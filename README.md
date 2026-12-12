@@ -1,5 +1,4 @@
-EcoFootprint Assistant (UN SDG 13: Climate Action)
-
+EcoFootprint Assistant Chatbot
 EcoFootprint Assistant is a conversational chatbot built in Botpress Studio. It evaluates a user's daily habits, calculates an EcoFootprint score, and shares practical, local ways to reduce emissions and waste.
 
 How It Works
